@@ -14,11 +14,7 @@ export default function ProductCard (props) {
       <p className="product-Description">{props.description}</p>
 
       <img src={props.image}/>
-
-      
-      
-
-
+      <p className="product-price">${props.price}</p>      
       <button className="add-to-cart-button">Add to Cart</button>
     
     </div>
